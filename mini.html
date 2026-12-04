@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inkwell & Ivy — Online Bookstore</title>
+  <link rel="stylesheet" href="mini.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">Inkwell <span>&amp;</span> Ivy</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cart.html">Cart (3)</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Independent since 1998</span>
+        <h1>Stories worth <em>staying up</em> for.</h1>
+        <p>Hand-picked fiction, ideas and history from the bookshop on the corner, now online.</p>
+        <div class="btn-row">
+          <a href="books.html" class="btn btn-primary">Browse books</a>
+          <a href="#offers" class="btn btn-ghost">See offers</a>
+        </div>
+      </div>
+      <div class="hero-books">
+        <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="The Great Gatsby">
+        <img src="https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg" alt="Sapiens">
+        <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits">
+      </div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="section-title">Shop by category</h2>
+    <div class="category-grid">
+      <a href="books.html#fiction" class="category"><strong>Fiction</strong><small>2 titles →</small></a>
+      <a href="books.html#technology" class="category"><strong>Technology</strong><small>2 titles →</small></a>
+      <a href="books.html#science" class="category"><strong>Science</strong><small>2 titles →</small></a>
+      <a href="books.html#history" class="category"><strong>History</strong><small>1 title →</small></a>
+      <a href="books.html#self-help" class="category"><strong>Self-Help</strong><small>1 title →</small></a>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="section-title">Featured books</h2>
+    <div class="book-grid">
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="The Great Gatsby"></div>
+        <div class="book-info"><span class="eyebrow">Fiction</span><h3>The Great Gatsby</h3><p class="author">F. Scott Fitzgerald</p><p class="price">$12.99</p></div>
+      </a>
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg" alt="Clean Code"></div>
+        <div class="book-info"><span class="eyebrow">Technology</span><h3>Clean Code</h3><p class="author">Robert C. Martin</p><p class="price">$39.99</p></div>
+      </a>
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg" alt="Sapiens"></div>
+        <div class="book-info"><span class="eyebrow">History</span><h3>Sapiens</h3><p class="author">Yuval Noah Harari</p><p class="price">$18.50</p></div>
+      </a>
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits"></div>
+        <div class="book-info"><span class="eyebrow">Self-Help</span><h3>Atomic Habits</h3><p class="author">James Clear</p><p class="price">$16.99</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2 class="section-title">Best sellers</h2>
+    <ol class="best-list">
+      <li><span class="rank">1</span><a href="details.html"><strong>Atomic Habits</strong><span>James Clear</span></a></li>
+      <li><span class="rank">2</span><a href="details.html"><strong>Sapiens</strong><span>Yuval Noah Harari</span></a></li>
+      <li><span class="rank">3</span><a href="details.html"><strong>1984</strong><span>George Orwell</span></a></li>
+    </ol>
+  </section>
+
+  <section id="offers" class="offers">
+    <div class="container section">
+      <span class="eyebrow">This week only</span>
+      <h2 class="section-title">Up to 25% off selected titles</h2>
+      <div class="book-grid">
+        <a href="details.html" class="book-card">
+          <div class="cover"><span class="badge">Sale</span><img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="1984"></div>
+          <div class="book-info"><span class="eyebrow">Fiction</span><h3>1984</h3><p class="author">George Orwell</p><p class="price">$9.99 <s>$13.99</s></p></div>
+        </a>
+        <a href="details.html" class="book-card">
+          <div class="cover"><span class="badge">Sale</span><img src="https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg" alt="A Brief History of Time"></div>
+          <div class="book-info"><span class="eyebrow">Science</span><h3>A Brief History of Time</h3><p class="author">Stephen Hawking</p><p class="price">$14.25 <s>$18.99</s></p></div>
+        </a>
+        <a href="details.html" class="book-card">
+          <div class="cover"><span class="badge">Sale</span><img src="https://covers.openlibrary.org/b/isbn/9781593279509-L.jpg" alt="Eloquent JavaScript"></div>
+          <div class="book-info"><span class="eyebrow">Technology</span><h3>Eloquent JavaScript</h3><p class="author">Marijn Haverbeke</p><p class="price">$29.99 <s>$39.95</s></p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><span class="logo">Inkwell &amp; Ivy</span><p>Your independent online bookstore.</p></div>
+      <div><h4>Shop</h4><a href="books.html">All books</a><a href="index.html#offers">Offers</a><a href="cart.html">Cart</a></div>
+      <div><h4>Categories</h4><a href="books.html#fiction">Fiction</a><a href="books.html#technology">Technology</a><a href="books.html#science">Science</a></div>
+      <div><h4>Help</h4><a href="contact.html">Contact us</a><p>(503) 555-0142</p></div>
+    </div>
+    <p class="copyright">© 2026 Inkwell &amp; Ivy. Student project.</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books — Inkwell & Ivy</title>
+  <link rel="stylesheet" href="mini.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">Inkwell <span>&amp;</span> Ivy</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="books.html" class="active">Books</a>
+        <a href="cart.html">Cart (3)</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container section">
+    <h1 class="section-title">All books</h1>
+    <div class="filters">
+      <a href="books.html" class="chip active">All</a>
+      <a href="#fiction" class="chip">Fiction</a>
+      <a href="#technology" class="chip">Technology</a>
+      <a href="#science" class="chip">Science</a>
+      <a href="#history" class="chip">History</a>
+      <a href="#self-help" class="chip">Self-Help</a>
+    </div>
+
+    <h2 id="fiction" class="cat-heading">Fiction</h2>
+    <div class="book-grid">
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="The Great Gatsby"></div>
+        <div class="book-info"><h3>The Great Gatsby</h3><p class="author">F. Scott Fitzgerald</p><p class="price">$12.99</p></div>
+      </a>
+      <a href="details.html" class="book-card">
+        <div class="cover"><span class="badge">Sale</span><img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="1984"></div>
+        <div class="book-info"><h3>1984</h3><p class="author">George Orwell</p><p class="price">$9.99 <s>$13.99</s></p></div>
+      </a>
+    </div>
+
+    <h2 id="technology" class="cat-heading">Technology</h2>
+    <div class="book-grid">
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg" alt="Clean Code"></div>
+        <div class="book-info"><h3>Clean Code</h3><p class="author">Robert C. Martin</p><p class="price">$39.99</p></div>
+      </a>
+      <a href="details.html" class="book-card">
+        <div class="cover"><span class="badge">Sale</span><img src="https://covers.openlibrary.org/b/isbn/9781593279509-L.jpg" alt="Eloquent JavaScript"></div>
+        <div class="book-info"><h3>Eloquent JavaScript</h3><p class="author">Marijn Haverbeke</p><p class="price">$29.99 <s>$39.95</s></p></div>
+      </a>
+    </div>
+
+    <h2 id="science" class="cat-heading">Science</h2>
+    <div class="book-grid">
+      <a href="details.html" class="book-card">
+        <div class="cover"><span class="badge">Sale</span><img src="https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg" alt="A Brief History of Time"></div>
+        <div class="book-info"><h3>A Brief History of Time</h3><p class="author">Stephen Hawking</p><p class="price">$14.25 <s>$18.99</s></p></div>
+      </a>
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780393609394-L.jpg" alt="Astrophysics for People in a Hurry"></div>
+        <div class="book-info"><h3>Astrophysics for People in a Hurry</h3><p class="author">Neil deGrasse Tyson</p><p class="price">$13.50</p></div>
+      </a>
+    </div>
+
+    <h2 id="history" class="cat-heading">History</h2>
+    <div class="book-grid">
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg" alt="Sapiens"></div>
+        <div class="book-info"><h3>Sapiens</h3><p class="author">Yuval Noah Harari</p><p class="price">$18.50</p></div>
+      </a>
+    </div>
+
+    <h2 id="self-help" class="cat-heading">Self-Help</h2>
+    <div class="book-grid">
+      <a href="details.html" class="book-card">
+        <div class="cover"><img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits"></div>
+        <div class="book-info"><h3>Atomic Habits</h3><p class="author">James Clear</p><p class="price">$16.99</p></div>
+      </a>
+    </div>
+  </section>
+
+  <footer><p class="copyright">© 2026 Inkwell &amp; Ivy. Student project.</p></footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atomic Habits — Inkwell & Ivy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">Inkwell <span>&amp;</span> Ivy</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="books.html" class="active">Books</a>
+        <a href="cart.html">Cart (3)</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container section">
+    <p class="crumbs"><a href="index.html">Home</a> / <a href="books.html">Books</a> / Atomic Habits</p>
+    <div class="details">
+      <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Cover of Atomic Habits">
+      <div>
+        <span class="eyebrow">Self-Help</span>
+        <h1>Atomic Habits</h1>
+        <p class="author">by James Clear</p>
+        <p class="big-price">$16.99</p>
+        <p>A practical guide to building good habits and breaking bad ones. James Clear shows how tiny changes, repeated every day, add up to remarkable results over time.</p>
+        <dl class="pub-info">
+          <div><dt>Publisher</dt><dd>Avery</dd></div>
+          <div><dt>Published</dt><dd>October 2018</dd></div>
+          <div><dt>Pages</dt><dd>320</dd></div>
+          <div><dt>ISBN</dt><dd>9780735211292</dd></div>
+          <div><dt>Language</dt><dd>English</dd></div>
+          <div><dt>Format</dt><dd>Hardcover</dd></div>
+        </dl>
+        <div class="btn-row">
+          <a href="cart.html" class="btn btn-primary">Add to cart</a>
+          <a href="books.html" class="btn btn-ghost">Back to books</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer><p class="copyright">© 2026 Inkwell &amp; Ivy. Student project.</p></footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — Inkwell & Ivy</title>
+  <link rel="stylesheet" href="mini.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">Inkwell <span>&amp;</span> Ivy</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cart.html" class="active">Cart (3)</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container section">
+    <h1 class="section-title">Your cart</h1>
+    <div class="cart">
+      <ul class="cart-list">
+        <li class="cart-item">
+          <img src="https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg" alt="Atomic Habits">
+          <div><h3>Atomic Habits</h3><p class="author">James Clear · Qty: 1</p></div>
+          <p class="price">$16.99</p>
+        </li>
+        <li class="cart-item">
+          <img src="https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg" alt="1984">
+          <div><h3>1984</h3><p class="author">George Orwell · Qty: 2</p></div>
+          <p class="price">$19.98</p>
+        </li>
+        <li class="cart-item">
+          <img src="https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg" alt="Clean Code">
+          <div><h3>Clean Code</h3><p class="author">Robert C. Martin · Qty: 1</p></div>
+          <p class="price">$39.99</p>
+        </li>
+      </ul>
+      <aside class="summary">
+        <h2>Order summary</h2>
+        <p><span>Subtotal</span><span>$76.96</span></p>
+        <p><span>Shipping</span><span>Free</span></p>
+        <p class="total"><span>Total</span><span>$76.96</span></p>
+        <a href="#" class="btn btn-primary">Checkout (demo)</a>
+      </aside>
+    </div>
+  </section>
+
+  <footer><p class="copyright">© 2026 Inkwell &amp; Ivy. Student project.</p></footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Inkwell & Ivy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">Inkwell <span>&amp;</span> Ivy</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cart.html">Cart (3)</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container section">
+    <h1 class="section-title">Get in touch</h1>
+    <div class="contact">
+      <div class="info-cards">
+        <div class="info-card"><h3>Visit us</h3><p>42 Bookbinder Lane<br>Portland, OR 97205</p></div>
+        <div class="info-card"><h3>Opening hours</h3><p>Mon–Sat: 9am – 8pm<br>Sun: 11am – 6pm</p></div>
+        <div class="info-card"><h3>Call</h3><p>(503) 555-0142</p></div>
+        <div class="info-card"><h3>Email</h3><p>hello@inkwellivy.example</p></div>
+      </div>
+      <form>
+        <label>Name <input type="text" required></label>
+        <label>Email <input type="email" required></label>
+        <label>Message <textarea rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer><p class="copyright">© 2026 Inkwell &amp; Ivy. Student project.</p></footer>
+</body>
+</html>
